@@ -1,0 +1,78 @@
+.order-success-page {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: #f8f6f2;
+}
+
+.success-card {
+    background: white;
+    max-width: 650px;
+    width: 100%;
+    padding: 55px 35px;
+    text-align: center;
+}
+
+.success-card>svg {
+    color: #55966a;
+    margin-bottom: 25px;
+}
+
+.success-label {
+    color: #b89b72;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.success-card h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.success-card>p:not(.success-label) {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.success-order-details {
+    background: #f8f6f2;
+    padding: 20px;
+    margin: 25px 0;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.success-order-details p {
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.success-button {
+    display: block;
+    background: #171717;
+    color: white;
+    padding: 17px;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 25px;
+}
+
+.success-button:hover {
+    background: #b89b72;
+}
+
+.success-home {
+    display: inline-block;
+    margin-top: 20px;
+    color: #777;
+    font-size: 12px;
+}

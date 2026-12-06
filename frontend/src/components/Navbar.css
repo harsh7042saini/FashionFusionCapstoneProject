@@ -1,0 +1,302 @@
+.navbar {
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #eae7e1;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-container {
+    max-width: 1400px;
+    min-height: 82px;
+    margin: auto;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.navbar-logo {
+    color: #171717;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+.navbar-logo span {
+    color: #a8875b;
+}
+
+.navbar-logo small {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 3px;
+    color: #888;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 0.2s;
+    white-space: nowrap;
+}
+
+.navbar-links a:hover {
+    color: #a8875b;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.navbar-icon {
+    color: #222;
+    background: none;
+    border: none;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    padding: 5px;
+}
+
+.navbar-icon:hover {
+    color: #a8875b;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -7px;
+    background: #a8875b;
+    color: white;
+    font-size: 10px;
+    min-width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 3px;
+}
+
+.navbar-account {
+    position: relative;
+}
+
+.account-dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 35px;
+    width: 220px;
+    background: white;
+    border: 1px solid #eee;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.navbar-account:hover .account-dropdown {
+    display: block;
+}
+
+.account-user-info {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 8px;
+    overflow: hidden;
+}
+
+.account-user-info strong,
+.account-user-info span {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.account-user-info strong {
+    font-size: 14px;
+    color: #222;
+}
+
+.account-user-info span {
+    font-size: 11px;
+    color: #888;
+    margin-top: 4px;
+}
+
+.account-dropdown a,
+.account-dropdown button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 10px;
+    color: #333;
+    text-decoration: none;
+    border: none;
+    background: white;
+    font-size: 13px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.account-dropdown a:hover,
+.account-dropdown button:hover {
+    background: #f7f4ef;
+    color: #a8875b;
+}
+
+.navbar-search-form {
+    max-width: 1400px;
+    margin: auto;
+    padding: 15px 5%;
+    display: flex;
+    gap: 10px;
+    background: #faf9f6;
+}
+
+.navbar-search-form input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+}
+
+.navbar-search-form button {
+    background: #171717;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.mobile-menu-btn,
+.mobile-only-link,
+.mobile-logout-btn {
+    display: none;
+}
+
+@media (max-width: 1100px) {
+    .navbar-links {
+        gap: 13px;
+    }
+
+    .navbar-links a {
+        font-size: 11px;
+    }
+
+    .navbar-logo {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 850px) {
+    .navbar-container {
+        min-height: 72px;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+        border: none;
+        background: none;
+        cursor: pointer;
+        color: #222;
+    }
+
+    .navbar-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 6%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar-links.active {
+        display: flex;
+    }
+
+    .navbar-links a {
+        width: 100%;
+        padding: 13px 0;
+        border-bottom: 1px solid #eee;
+        font-size: 13px;
+    }
+
+    .mobile-only-link,
+    .mobile-logout-btn {
+        display: flex !important;
+    }
+
+    .mobile-logout-btn {
+        align-items: center;
+        gap: 8px;
+        border: none;
+        background: none;
+        padding: 14px 0;
+        color: #a33;
+        cursor: pointer;
+    }
+
+    .navbar-logo {
+        font-size: 20px;
+    }
+
+    .navbar-actions {
+        gap: 12px;
+    }
+
+    .account-dropdown {
+        display: none !important;
+    }
+}
+
+@media (max-width: 400px) {
+    .navbar-container {
+        padding: 0 4%;
+        gap: 10px;
+    }
+
+    .navbar-logo {
+        font-size: 17px;
+    }
+
+    .navbar-logo small {
+        font-size: 7px;
+    }
+
+    .navbar-actions {
+        gap: 7px;
+    }
+}
